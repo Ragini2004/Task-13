@@ -1,0 +1,11 @@
+
+-- Task 13 KPI Measures
+
+Total Sales =
+SUM ( Sales[Sales] )
+
+Total Profit =
+SUM ( Sales[Profit] )
+
+Profit Margin =
+DIVIDE ( [Total Profit], [Total Sales] )
